@@ -1,0 +1,3 @@
+{
+  "extends": "@Enterprise-CRM/config/tsconfig.base.json"
+}

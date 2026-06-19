@@ -1,0 +1,24 @@
+{
+  "$schema": "https://ui.shadcn.com/schema.json",
+  "style": "base-lyra",
+  "rsc": true,
+  "tsx": true,
+  "tailwind": {
+    "config": "",
+    "css": "src/styles/globals.css",
+    "baseColor": "neutral",
+    "cssVariables": true,
+    "prefix": ""
+  },
+  "iconLibrary": "lucide",
+  "aliases": {
+    "components": "@Enterprise-CRM/ui/components",
+    "utils": "@Enterprise-CRM/ui/lib/utils",
+    "hooks": "@Enterprise-CRM/ui/hooks",
+    "lib": "@Enterprise-CRM/ui/lib",
+    "ui": "@Enterprise-CRM/ui/components"
+  },
+  "menuColor": "default",
+  "menuAccent": "subtle",
+  "registries": {}
+}
